@@ -273,15 +273,16 @@ if __name__ == '__main__':
         logger.info("Base de données initialisée")
 
     logger.info("Démarrage de Firdaws API avec WebSockets")
+    port = int(os.environ.get('PORT', '5000'))
     print("\n" + "="*50)
     print("FIRDAWS API - Mosquee Firdaws Backend")
     print("="*50)
     print(f"Environnement: {os.environ.get('FLASK_ENV', 'development')}")
-    print(f"Base de données: {app.config.get('SQLALCHEMY_DATABASE_URI')}")
+    print("Base de données: configuration chargée")
     print("="*50)
-    print("Serveur démarré sur http://127.0.0.1:5000")
-    print("WebSocket disponible sur ws://127.0.0.1:5000")
+    print(f"Serveur démarré sur http://0.0.0.0:{port}")
+    print(f"WebSocket disponible sur ws://0.0.0.0:{port}")
     print("="*50 + "\n")
 
-    socketio.run(app, debug=app.config['DEBUG'], host="0.0.0.0", port=5000, allow_unsafe_werkzeug=True)
+    socketio.run(app, debug=app.config['DEBUG'], host="0.0.0.0", port=port, allow_unsafe_werkzeug=True)
 

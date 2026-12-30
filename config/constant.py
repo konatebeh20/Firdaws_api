@@ -173,8 +173,7 @@ def validate_env():
                 f"   Utilisation des valeurs de développement par défaut.\n"
             )
     
-    # Affiche la base utilisée
-    print(f"\nBase de données : {SQL_DB_URL}")
+    print("\nBase de données : configuration chargée")
     print(f"Environnement : {FLASK_ENV}\n")
 
 validate_env()

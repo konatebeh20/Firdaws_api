@@ -17,16 +17,10 @@ NOUR MOSQUÉE - BACKEND FLASK RESTFUL
    venv\Scripts\activate     (Windows)
 
 3. Installer les dépendances :
-   pip install cryptography
-
-   pip install python-dotenv
-
-   python -m venv venv && pip install -r requirements.txt
-   
-   pip install -r requirements.txt
+   python -m pip install -r requirements.txt
 
 4. Vérifie l'installation
-   pip list | grep cryptography
+   python -m pip show cryptography
 
 5. Desactiver l'environnement
    deactivate
